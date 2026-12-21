@@ -5,5 +5,8 @@ Merged upstream pull requests and the problems they fixed.
 | Project | Contribution | Pull request |
 | --- | --- | --- |
 | Nacos | Fixed literal backslash handling in default auth searches. Added a Derby regression test and documented the escaping order in English and Chinese. | [alibaba/nacos#16165](https://github.com/alibaba/nacos/pull/16165) |
+| Nacos | Fixed locale-sensitive config file type inference for Turkish JVM locales using Locale.ROOT. Added a regression test. | [alibaba/nacos#16174](https://github.com/alibaba/nacos/pull/16174) |
+| Nacos | Preserved application-name filtering when exporting configuration through a separately deployed Console. Added a regression test and verified exported ZIP contents. | [alibaba/nacos#16176](https://github.com/alibaba/nacos/pull/16176) |
+| Nacos | Fixed batch deregistration of Naming instances that share an IP and port across clusters. Added Java SDK integration cases for explicit and default clusters. | [alibaba/nacos#16190](https://github.com/alibaba/nacos/pull/16190) |
 | CloudEvents Go | Fixed AMQP extension handling so setting an extension to `nil` removes it. | [cloudevents/sdk-go#1401](https://github.com/cloudevents/sdk-go/pull/1401) |
 | JetLinks Community | Added support for converting `Timestamp` values in `CommonConfiguration`. | [jetlinks/jetlinks-community#757](https://github.com/jetlinks/jetlinks-community/pull/757) |
