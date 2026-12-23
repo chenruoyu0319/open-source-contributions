@@ -12,5 +12,6 @@ Merged upstream pull requests and the problems they fixed.
 | Nacos | Applied Naming defaults to built-in DNS lookups. | [alibaba/nacos#16194](https://github.com/alibaba/nacos/pull/16194) |
 | Nacos | Restored configuration listener updates after a local failover file was removed. | [alibaba/nacos#16198](https://github.com/alibaba/nacos/pull/16198) |
 | Nacos | Preserved the original Naming registrations when the Java client replays them after reconnecting. | [alibaba/nacos#16192](https://github.com/alibaba/nacos/pull/16192) |
+| Nacos | Restored configuration tags and description when rolling back to a historical version, including explicitly empty metadata in separate Console deployments. | [alibaba/nacos#16186](https://github.com/alibaba/nacos/pull/16186) |
 | CloudEvents Go | Fixed AMQP extension handling so setting an extension to `nil` removes it. | [cloudevents/sdk-go#1401](https://github.com/cloudevents/sdk-go/pull/1401) |
 | JetLinks Community | Added support for converting `Timestamp` values in `CommonConfiguration`. | [jetlinks/jetlinks-community#757](https://github.com/jetlinks/jetlinks-community/pull/757) |
