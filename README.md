@@ -15,3 +15,4 @@ Merged upstream pull requests and the problems they fixed.
 | Nacos | Restored configuration tags and description when rolling back to a historical version, including explicitly empty metadata in separate Console deployments. | [alibaba/nacos#16186](https://github.com/alibaba/nacos/pull/16186) |
 | CloudEvents Go | Fixed AMQP extension handling so setting an extension to `nil` removes it. | [cloudevents/sdk-go#1401](https://github.com/cloudevents/sdk-go/pull/1401) |
 | JetLinks Community | Added support for converting `Timestamp` values in `CommonConfiguration`. | [jetlinks/jetlinks-community#757](https://github.com/jetlinks/jetlinks-community/pull/757) |
+| JavaParser | Fixed generic record printing so type parameters appear before the component list. Added regression tests for pretty printing and lexical preservation. | [javaparser/javaparser#5311](https://github.com/javaparser/javaparser/pull/5311) |
